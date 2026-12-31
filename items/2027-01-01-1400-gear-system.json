@@ -1,0 +1,14 @@
+{
+ "id": "2027-01-01-1400-gear-system",
+ "at": "2027-01-01T13:00:00.000Z",
+ "state": "waiting",
+ "api": "v27.0",
+ "caption": "Can you solve it before the gears move?\nFollow the gears one by one. 3 levels, with more gears each time.\nClockwise or counterclockwise?\n\n#gears #puzzle #satisfying #wonderloop",
+ "offset": 1000,
+ "video": "https://github.com/hepkolayivardir-ux/playwonderloop/releases/download/queue/2027-01-01-1400-gear-system.mp4",
+ "cover": "https://github.com/hepkolayivardir-ux/playwonderloop/releases/download/queue/2027-01-01-1400-gear-system.jpg",
+ "assets": [
+  978605853,
+  978606337
+ ]
+}
