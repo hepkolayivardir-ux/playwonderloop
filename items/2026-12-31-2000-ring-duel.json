@@ -1,7 +1,7 @@
 {
  "id": "2026-12-31-2000-ring-duel",
  "at": "2026-12-31T19:00:00.000Z",
- "state": "sending",
+ "state": "published",
  "api": "v27.0",
  "caption": "⚽ Arda Güler 🆚 Lamine Yamal: Who will win?\nWhoever slips through the gap breaks the ring and scores. A fan-made computer simulation, not a real match.\nArda Güler 🆚 Lamine Yamal ?\n\n#football #ardaguler #lamineyamal #wonderloop",
  "offset": 3867,
@@ -10,5 +10,8 @@
  "assets": [
   978958960,
   978959743
- ]
+ ],
+ "post": "18204480691381492",
+ "url": "https://www.instagram.com/reel/Dhn5p4QKyy2/",
+ "live": "2026-12-31T19:00:09.243Z"
 }
