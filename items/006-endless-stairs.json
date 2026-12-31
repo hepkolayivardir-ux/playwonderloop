@@ -1,7 +1,7 @@
 {
  "id": "006-endless-stairs",
  "at": "2026-12-31T22:00:00.000Z",
- "state": "sending",
+ "state": "published",
  "api": "v27.0",
  "caption": "Can you see where it restarts?\nThe balls keep climbing and the loop never ends. Best with the sound on.\nHow many times did you watch it?\n\n#perfectloop #puzzle #satisfying #wonderloop",
  "offset": 300,
@@ -10,5 +10,8 @@
  "assets": [
   978601160,
   978602653
- ]
+ ],
+ "post": "18106760228544919",
+ "url": "https://www.instagram.com/reel/DhoNUMdo4Xj/",
+ "live": "2026-12-31T22:00:16.535Z"
 }
