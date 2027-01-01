@@ -1,0 +1,14 @@
+{
+ "id": "2027-01-02-1100-marble-race",
+ "at": "2027-01-02T10:00:00.000Z",
+ "state": "waiting",
+ "api": "v27.0",
+ "caption": "🇺🇸 USA 🆚 🇯🇵 Japan 🆚 🇪🇸 Spain 🆚 🇧🇷 Brazil\nPick your marble and watch the race. The lead can change at any moment.\n🇺🇸 / 🇯🇵 / 🇪🇸 / 🇧🇷 ?\n\n#marblerace #countryballs #satisfying #wonderloop",
+ "offset": 900,
+ "video": "https://github.com/hepkolayivardir-ux/playwonderloop/releases/download/queue/2027-01-02-1100-marble-race.mp4",
+ "cover": "https://github.com/hepkolayivardir-ux/playwonderloop/releases/download/queue/2027-01-02-1100-marble-race.jpg",
+ "assets": [
+  983244398,
+  983244808
+ ]
+}
