@@ -1,7 +1,7 @@
 {
  "id": "001-mechanical-marble-machine",
  "at": "2027-01-01T19:00:00.000Z",
- "state": "sending",
+ "state": "published",
  "api": "v27.0",
  "caption": "The marble machine that never stops\nA screw lifts the steel marbles, a copper switch sorts them, and one marble frees the next. 3D animation, best with the sound on.\nWhich part would you watch all day?\n\n#marblerun #puzzle #satisfying #wonderloop",
  "offset": 5600,
@@ -12,5 +12,8 @@
   979728233
  ],
  "tries": 2,
- "error": "container: HTTP 400 Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page."
+ "error": "container: HTTP 400 Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page.",
+ "post": "18671161201014411",
+ "url": "https://www.instagram.com/reel/DhqrXK3B0nz/",
+ "live": "2027-01-01T20:38:21.776Z"
 }
