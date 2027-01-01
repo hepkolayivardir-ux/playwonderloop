@@ -1,7 +1,7 @@
 {
  "id": "2027-01-01-1700-team-battle",
  "at": "2027-01-01T16:00:00.000Z",
- "state": "waiting",
+ "state": "failed",
  "api": "v27.0",
  "caption": "⚽ 🖤🤍 💛💙 💛❤️ ❤️💙 Who will win?\nWeapons spin, the walls close in, and the last team standing wins. A fan-made computer simulation, not a real match.\n🖤🤍 / 💛💙 / 💛❤️ / ❤️💙 ?\n\n#fenerbahce #galatasaray #besiktas #trabzonspor #wonderloop",
  "offset": 11450,
@@ -11,6 +11,6 @@
   978996670,
   978999145
  ],
- "tries": 3,
+ "tries": 4,
  "error": "container: HTTP 400 Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page."
 }
