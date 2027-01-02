@@ -1,7 +1,7 @@
 {
  "id": "2027-01-02-1400-ball-multiplier",
  "at": "2027-01-02T13:00:00.000Z",
- "state": "sending",
+ "state": "published",
  "api": "v27.0",
  "caption": "One ball turns into chaos\nEach ball that finds the gap brings new ones back. It starts with a single ball and ends when the ring is full. Best with the sound on.\nWhat number did you guess?\n\n#simulation #puzzle #satisfying #wonderloop",
  "offset": 13617,
@@ -10,5 +10,8 @@
  "assets": [
   983813651,
   983814131
- ]
+ ],
+ "post": "18137358656499167",
+ "url": "https://www.instagram.com/reel/DhsdVOgvwbY/",
+ "live": "2027-01-02T13:14:14.374Z"
 }
