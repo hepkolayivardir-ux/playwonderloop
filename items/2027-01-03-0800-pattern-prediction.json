@@ -1,7 +1,7 @@
 {
  "id": "2027-01-03-0800-pattern-prediction",
  "at": "2027-01-02T03:00:00.000Z",
- "state": "sending",
+ "state": "published",
  "api": "v27.0",
  "caption": "Can you crack the pattern?\nThe pieces follow a hidden rule. 3 levels, and only one right answer in each.\nHow many levels did you solve?\n\n#braintest #puzzle #satisfying #wonderloop",
  "offset": 1000,
@@ -10,5 +10,8 @@
  "assets": [
   985823451,
   985823950
- ]
+ ],
+ "post": "18160075690491684",
+ "url": "https://www.instagram.com/reel/DhrXp9QgRdB/",
+ "live": "2027-01-02T03:05:27.151Z"
 }
